@@ -2,7 +2,7 @@
 (() => {
   "use strict";
 
-  const WHATSAPP = "447747480822";
+  const PHONE = "+447747480822";
   const SVG_NS = "http://www.w3.org/2000/svg";
 
   /* ---------- Mobile menu ---------- */
@@ -106,7 +106,8 @@
     out("list").textContent = picked.length ? picked.map((p) => p.name).join(", ") : "Pick a few ingredients to start.";
 
     const msg = `Hi Mr Wong! I'd like a bowl:\n- Base: ${broth.value}\n- Heat: ${HEAT[level]}\n- With: ${picked.map((p) => p.name).join(", ") || "your recommendation"}`;
-    send.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
+    // "?&body=" works on both iOS and Android SMS apps.
+    send.href = `sms:${PHONE}?&body=${encodeURIComponent(msg)}`;
   }
 
   form.addEventListener("input", render);

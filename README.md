@@ -6,7 +6,7 @@ Live preview: https://natansouza-dev.github.io/mr-wong-malatang-concept/
 
 ## What it shows
 - Bold yellow-and-black hero based on the shop's sign, with the mascot redrawn as SVG.
-- Live bowl builder: pick a base (Mala Soup, Tomato Soup, Mala Xiangguo), ingredients and heat level, watch the bowl fill up, then send the order as a WhatsApp message.
+- Live bowl builder: pick a base (Mala Soup, Tomato Soup, Mala Xiangguo), ingredients and heat level, watch the bowl fill up, then text the order to the shop (SMS).
 - Broth cards, a four-step "how it works", the Google rating (4.9 from 450 reviews), map, address and contact.
 
 ## Content notes
