@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mr Wong Malatang · 王贵仁砂锅麻辣烫 · Holborn, London</title>
+  <meta name="description" content="Build your own mala bowl in Holborn. Mala Soup, Tomato Soup or Mala Xiangguo, cooked fresh at 71 Red Lion St, near Holborn Station.">
+  <!-- Concept proposal, not the official website -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0d0b08">
+  <meta property="og:title" content="Mr Wong Malatang · Build your mala bowl your way">
+  <meta property="og:description" content="Concept website for Mr Wong Malatang, Holborn, London.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <a class="brand" href="#top" aria-label="Mr Wong Malatang, back to top">
+      <svg class="brand__logo" aria-hidden="true"><use href="#mascot"/></svg>
+      <span class="brand__text">
+        <strong>Mr Wong Malatang</strong>
+        <span lang="zh-Hans">王贵仁 · 砂锅麻辣烫</span>
+      </span>
+    </a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#build">Build a bowl</a>
+      <a href="#broths">Broths</a>
+      <a href="#how">How it works</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="btn btn--small" href="https://wa.me/447747480822" target="_blank" rel="noopener">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2.1 1.3 2.4 1.4.3.2.5.1.6 0l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.1Z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+    <button class="nav__toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><span></span><span></span></button>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <a href="#build">Build a bowl</a>
+    <a href="#broths">Broths</a>
+    <a href="#how">How it works</a>
+    <a href="#visit">Visit</a>
+    <a class="btn" href="https://wa.me/447747480822" target="_blank" rel="noopener">Message us on WhatsApp</a>
+  </div>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="hero__han" aria-hidden="true" lang="zh-Hans">麻辣烫</div>
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="dot"></span> Holborn · 71 Red Lion St</p>
+          <h1>Build your <em>mala bowl</em> your way.</h1>
+          <p class="lead">Pick your ingredients, choose your broth and set your heat. We cook it fresh, a short walk from Holborn Station.</p>
+          <div class="hero__cta">
+            <a class="btn" href="#build">Build my bowl</a>
+            <a class="btn btn--ghost" href="#visit">Find us</a>
+          </div>
+          <ul class="hero__facts" aria-label="Highlights">
+            <li><strong>4.9<span class="star" aria-hidden="true">★</span></strong><span>450 Google reviews</span></li>
+            <li><strong>£10–20</strong><span>per person</span></li>
+            <li><strong>3</strong><span>ways to eat it</span></li>
+          </ul>
+        </div>
+        <div class="hero__visual" aria-hidden="true">
+          <div class="steam"><span></span><span></span><span></span></div>
+          <svg class="hero__bowl" viewBox="0 0 400 300"><use href="#bowl-art"/></svg>
+          <div class="sticker sticker--a">Spicy</div>
+          <div class="sticker sticker--b">Fresh</div>
+          <div class="sticker sticker--c" lang="zh-Hans">辣</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TICKER -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>Spicy</span><i>麻</i><span>Tasty</span><i>辣</i><span>Fresh</span><i>烫</i><span>Satisfying</span><i>✦</i>
+        <span>Spicy</span><i>麻</i><span>Tasty</span><i>辣</i><span>Fresh</span><i>烫</i><span>Satisfying</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- BUILDER -->
+    <section class="builder" id="build" aria-labelledby="build-title">
+      <div class="section-head">
+        <p class="eyebrow">DIY Malatang</p>
+        <h2 id="build-title">Your bowl, built live.</h2>
+        <p>Three quick choices. Watch your bowl fill up, then send it to us on WhatsApp.</p>
+      </div>
+
+      <div class="builder__grid">
+        <div class="builder__stage">
+          <svg class="builder__bowl" viewBox="0 0 400 300" role="img" aria-labelledby="bowl-label">
+            <title id="bowl-label">Preview of your bowl</title>
+            <defs>
+              <radialGradient id="g-broth" cx="50%" cy="40%" r="60%">
+                <stop offset="0" stop-color="#e0472a"/>
+                <stop offset="1" stop-color="#b31d12"/>
+              </radialGradient>
+            </defs>
+            <ellipse cx="200" cy="272" rx="150" ry="16" fill="#000" opacity=".45"/>
+            <path d="M40 120 Q48 262 200 262 Q352 262 360 120 Z" fill="#f6f1e7"/>
+            <path d="M40 120 Q48 262 200 262 Q352 262 360 120 Z" fill="url(#g-bowl-shade)" opacity=".5"/>
+            <ellipse cx="200" cy="120" rx="160" ry="40" fill="#fffdf8"/>
+            <ellipse cx="200" cy="124" rx="146" ry="32" fill="url(#g-broth)" class="broth"/>
+            <g class="bowl-items"></g>
+            <g class="chili-flakes"></g>
+          </svg>
+          <div class="builder__ticket" aria-live="polite">
+            <p class="ticket__label">Your bowl</p>
+            <p class="ticket__line"><span>Broth</span><strong data-out="broth">Mala Soup</strong></p>
+            <p class="ticket__line"><span>Heat</span><strong data-out="heat">Medium</strong></p>
+            <p class="ticket__line"><span>Ingredients</span><strong data-out="count">0 picked</strong></p>
+            <p class="ticket__list" data-out="list">Pick a few ingredients to start.</p>
+          </div>
+        </div>
+
+        <form class="builder__form" id="bowl-form">
+          <fieldset>
+            <legend><span class="step">01</span> Choose your broth</legend>
+            <div class="chips chips--broth">
+              <label><input type="radio" name="broth" value="Mala Soup" data-c="#b31d12" data-h="#e0472a" checked><span>Mala Soup<small>Numbing &amp; spicy</small></span></label>
+              <label><input type="radio" name="broth" value="Tomato Soup" data-c="#d84a22" data-h="#f2873f"><span>Tomato Soup<small>Rich &amp; tangy</small></span></label>
+              <label><input type="radio" name="broth" value="Mala Xiangguo" data-c="#5a1a0c" data-h="#8c2d12"><span>Mala Xiangguo<small>Dry-fried, no soup</small></span></label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend><span class="step">02</span> Pick your ingredients</legend>
+            <div class="chips chips--ing" id="ingredients"></div>
+          </fieldset>
+
+          <fieldset>
+            <legend><span class="step">03</span> Set your heat</legend>
+            <div class="heat">
+              <input type="range" id="heat" name="heat" min="0" max="4" step="1" value="2" aria-describedby="heat-value">
+              <div class="heat__scale" aria-hidden="true"><span>Gentle</span><span>Sichuan fire</span></div>
+              <p id="heat-value" class="heat__value">Medium</p>
+            </div>
+          </fieldset>
+
+          <div class="builder__actions">
+            <a class="btn" id="send-bowl" href="https://wa.me/447747480822" target="_blank" rel="noopener">Send my bowl on WhatsApp</a>
+            <button type="button" class="btn btn--ghost" id="reset-bowl">Start again</button>
+          </div>
+          <p class="note">Sample ingredient list for this concept. The real counter changes daily.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- BROTHS -->
+    <section class="broths" id="broths" aria-labelledby="broths-title">
+      <div class="section-head section-head--light">
+        <p class="eyebrow">Three ways to eat it</p>
+        <h2 id="broths-title">Pick your base.</h2>
+      </div>
+      <div class="broths__grid">
+        <article class="broth-card broth-card--mala">
+          <span class="broth-card__han" lang="zh-Hans" aria-hidden="true">麻辣</span>
+          <h3>Mala Soup</h3>
+          <p>The classic. A deep red broth with chilli and Sichuan peppercorn, the tingle that makes malatang famous.</p>
+          <a href="#build" data-pick="Mala Soup">Build with this</a>
+        </article>
+        <article class="broth-card broth-card--tomato">
+          <span class="broth-card__han" lang="zh-Hans" aria-hidden="true">番茄</span>
+          <h3>Tomato Soup</h3>
+          <p>Bright, rich and tangy. A softer start for first-timers, or for the days you want comfort over fire.</p>
+          <a href="#build" data-pick="Tomato Soup">Build with this</a>
+        </article>
+        <article class="broth-card broth-card--xiangguo">
+          <span class="broth-card__han" lang="zh-Hans" aria-hidden="true">香锅</span>
+          <h3>Mala Xiangguo</h3>
+          <p>No soup, all flavour. Your ingredients stir-fried in a hot wok with mala spices, glossy and aromatic.</p>
+          <a href="#build" data-pick="Mala Xiangguo">Build with this</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="how" id="how" aria-labelledby="how-title">
+      <div class="section-head">
+        <p class="eyebrow">How it works</p>
+        <h2 id="how-title">From fridge to bowl in minutes.</h2>
+      </div>
+      <ol class="how__steps">
+        <li><span class="how__n">1</span><h3>Grab a bowl</h3><p>Walk along the counter and fill your bowl with what you love.</p></li>
+        <li><span class="how__n">2</span><h3>Choose your base</h3><p>Mala Soup, Tomato Soup or dry Mala Xiangguo.</p></li>
+        <li><span class="how__n">3</span><h3>Set the heat</h3><p>From gentle to proper Sichuan fire. Your call.</p></li>
+        <li><span class="how__n">4</span><h3>Cooked fresh</h3><p>We cook it to order and bring it to your table, steaming.</p></li>
+      </ol>
+    </section>
+
+    <!-- PROMISES -->
+    <section class="promise" aria-label="What we stand for">
+      <ul class="promise__grid">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c8 0 14-6 14-14-8 0-14 6-14 14Zm0 0 7-7"/></svg><h3>Fresh ingredients</h3></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c2 3 5 5 5 9a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-8Z"/></svg><h3>Tasty &amp; satisfying</h3></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10Z"/></svg><h3>A healthy choice</h3></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11h18a9 9 0 0 1-18 0Zm6-4c0-2 2-2 2-4m3 4c0-2 2-2 2-4"/></svg><h3>DIY malatang</h3></li>
+      </ul>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="rating" aria-labelledby="rating-title">
+      <div class="rating__inner">
+        <p class="rating__score" aria-hidden="true">4.9</p>
+        <div>
+          <div class="rating__stars" aria-hidden="true">★★★★★</div>
+          <h2 id="rating-title">Rated 4.9 by 450 diners on Google.</h2>
+          <p>Build-your-own bowls with a 4.9 rating. Read what people say, then come and judge for yourself.</p>
+          <a class="btn btn--dark" href="https://www.google.com/maps/search/?api=1&amp;query=Mr+Wong+Malatang+71+Red+Lion+St+London+WC1R+4NA" target="_blank" rel="noopener">Read reviews on Google</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISIT -->
+    <section class="visit" id="visit" aria-labelledby="visit-title">
+      <div class="visit__info">
+        <p class="eyebrow">Visit</p>
+        <h2 id="visit-title">Come hungry.</h2>
+        <dl class="visit__list">
+          <div><dt>Address</dt><dd>71 Red Lion St<br>London WC1R 4NA</dd></div>
+          <div><dt>Getting here</dt><dd>A short walk from Holborn Station</dd></div>
+          <div><dt>Opening hours</dt><dd>Closes 9:30pm<br><small>Check Google for today's hours</small></dd></div>
+          <div><dt>Phone &amp; WhatsApp</dt><dd><a href="tel:+447747480822">+44 7747 480822</a></dd></div>
+          <div><dt>Ways to eat</dt><dd>Dine in · Drive-through · Delivery</dd></div>
+        </dl>
+        <div class="hero__cta">
+          <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=71+Red+Lion+St+London+WC1R+4NA" target="_blank" rel="noopener">Get directions</a>
+          <a class="btn btn--ghost" href="https://wa.me/447747480822" target="_blank" rel="noopener">WhatsApp us</a>
+        </div>
+      </div>
+      <div class="visit__map">
+        <iframe title="Map showing 71 Red Lion St, London" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://maps.google.com/maps?q=71%20Red%20Lion%20St%2C%20London%20WC1R%204NA&amp;z=16&amp;output=embed"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__brand">
+      <svg class="brand__logo" aria-hidden="true"><use href="#mascot"/></svg>
+      <div>
+        <strong>Mr Wong Malatang</strong>
+        <span lang="zh-Hans">王贵仁砂锅麻辣烫 · Holborn</span>
+      </div>
+    </div>
+    <p class="footer__note">Concept website made by Natan Souza as a proposal. Not the official website of Mr Wong Malatang.</p>
+    <a class="footer__top" href="#top">Back to top ↑</a>
+  </footer>
+
+  <a class="fab" href="https://wa.me/447747480822" target="_blank" rel="noopener" aria-label="Message Mr Wong Malatang on WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2.1 1.3 2.4 1.4.3.2.5.1.6 0l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.1Z"/></svg>
+  </a>
+
+  <!-- Shared SVG symbols -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="g-bowl-shade" x1="0" x2="0" y1="0" y2="1">
+        <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+        <stop offset="1" stop-color="#b9a98c"/>
+      </linearGradient>
+      <radialGradient id="g-hero-broth" cx="50%" cy="40%" r="60%">
+        <stop offset="0" stop-color="#e0472a"/><stop offset="1" stop-color="#9e170e"/>
+      </radialGradient>
+    </defs>
+
+    <!-- Mascot: drawn from the shop sign (smiling chef, glasses, thumbs up) -->
+    <symbol id="mascot" viewBox="0 0 120 120">
+      <circle cx="60" cy="60" r="58" fill="#ffc414" stroke="#111" stroke-width="4"/>
+      <clipPath id="mascot-clip"><circle cx="60" cy="60" r="56"/></clipPath>
+      <g clip-path="url(#mascot-clip)">
+        <path d="M22 120c2-22 18-32 38-32s36 10 38 32Z" fill="#141210"/>
+        <path d="M44 92h32v28H44Z" fill="#d8261b"/>
+        <text x="60" y="113" text-anchor="middle" font-family="Noto Sans SC, sans-serif" font-weight="900" font-size="16" fill="#141210">辣</text>
+        <path d="M18 98c-4-6-2-12 4-13l3-8c2-4 7-2 6 2l-1 6h5c4 0 4 5 1 6 3 1 2 5-1 5 2 2 0 5-3 4Z" fill="#f4c9a3" stroke="#111" stroke-width="2"/>
+        <path d="M102 98c4-6 2-12-4-13l-3-8c-2-4-7-2-6 2l1 6h-5c-4 0-4 5-1 6-3 1-2 5 1 5-2 2 0 5 3 4Z" fill="#f4c9a3" stroke="#111" stroke-width="2"/>
+      </g>
+      <ellipse cx="60" cy="55" rx="26" ry="28" fill="#f6d0ab" stroke="#111" stroke-width="2.5"/>
+      <path d="M33 50c-3-20 10-30 27-30 18 0 30 9 27 30-6-9-15-14-28-14-9 0-18 5-26 14Z" fill="#141210"/>
+      <circle cx="49" cy="55" r="8" fill="none" stroke="#111" stroke-width="2.5"/>
+      <circle cx="71" cy="55" r="8" fill="none" stroke="#111" stroke-width="2.5"/>
+      <path d="M57 55h6" stroke="#111" stroke-width="2.5"/>
+      <path d="M45 56q4-4 8 0M67 56q4-4 8 0" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+      <path d="M49 67q11 11 22 0Z" fill="#7a1a10" stroke="#111" stroke-width="2" stroke-linejoin="round"/>
+      <circle cx="42" cy="65" r="3.5" fill="#f19b84" opacity=".8"/>
+      <circle cx="78" cy="65" r="3.5" fill="#f19b84" opacity=".8"/>
+    </symbol>
+
+    <!-- Hero bowl illustration -->
+    <symbol id="bowl-art" viewBox="0 0 400 300">
+      <ellipse cx="200" cy="272" rx="150" ry="16" fill="#000" opacity=".5"/>
+      <path d="M40 120 Q48 262 200 262 Q352 262 360 120 Z" fill="#f6f1e7"/>
+      <path d="M40 120 Q48 262 200 262 Q352 262 360 120 Z" fill="url(#g-bowl-shade)" opacity=".55"/>
+      <path d="M70 180q130 30 260 0" stroke="#ffc414" stroke-width="6" fill="none" opacity=".9"/>
+      <ellipse cx="200" cy="120" rx="160" ry="40" fill="#fffdf8"/>
+      <ellipse cx="200" cy="124" rx="146" ry="32" fill="url(#g-hero-broth)"/>
+      <!-- lotus root -->
+      <g transform="translate(130 112)"><circle r="20" fill="#f3e3c8" stroke="#d4b98e" stroke-width="2"/><circle cx="-8" cy="-5" r="4" fill="#c9381f"/><circle cx="6" cy="-8" r="4" fill="#c9381f"/><circle cx="9" cy="5" r="4" fill="#c9381f"/><circle cx="-5" cy="8" r="4" fill="#c9381f"/><circle r="3" fill="#c9381f"/></g>
+      <!-- broccoli -->
+      <g transform="translate(250 100)"><circle r="13" fill="#3f8a2d"/><circle cx="12" cy="4" r="11" fill="#4f9e36"/><circle cx="-10" cy="6" r="10" fill="#35772a"/><rect x="-3" y="10" width="7" height="14" rx="3" fill="#8bbf5a"/></g>
+      <!-- fish balls -->
+      <circle cx="190" cy="132" r="13" fill="#fbf4e6" stroke="#e3d3b5" stroke-width="2"/>
+      <circle cx="214" cy="116" r="11" fill="#fbf4e6" stroke="#e3d3b5" stroke-width="2"/>
+      <!-- prawn -->
+      <path d="M290 128c10-14 32-6 26 10-4 10-18 8-18 2 0-5 8-4 8-1" fill="none" stroke="#f07a4a" stroke-width="9" stroke-linecap="round"/>
+      <!-- tofu -->
+      <rect x="92" y="122" width="22" height="20" rx="3" fill="#f2d48a" transform="rotate(-12 103 132)"/>
+      <!-- bok choy -->
+      <path d="M160 96c10-12 30-10 34 2-12 6-22 6-34-2Z" fill="#5fae45"/>
+      <!-- chopsticks -->
+      <path d="M300 40 236 132M318 46 248 134" stroke="#7a4a22" stroke-width="7" stroke-linecap="round"/>
+      <!-- chilli + sesame -->
+      <g fill="#ffcf3a"><circle cx="150" cy="140" r="2"/><circle cx="236" cy="138" r="2"/><circle cx="270" cy="128" r="2"/><circle cx="176" cy="108" r="2"/></g>
+      <g fill="#6b0f08"><circle cx="230" cy="102" r="2.4"/><circle cx="162" cy="126" r="2.4"/><circle cx="280" cy="112" r="2.4"/></g>
+    </symbol>
+  </svg>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
