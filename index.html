@@ -13,7 +13,11 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@700;900&display=swap" rel="stylesheet">
+  <!-- Fonts load without blocking the first paint. The Chinese font only carries the characters the site uses. -->
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@700;900&display=swap&text=%E4%BB%81%E7%83%AB%E7%8E%8B%E7%95%AA%E7%A0%82%E8%8C%84%E8%B4%B5%E8%BE%A3%E9%94%85%E9%A6%99%E9%BA%BB" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@700;900&display=swap&text=%E4%BB%81%E7%83%AB%E7%8E%8B%E7%95%AA%E7%A0%82%E8%8C%84%E8%B4%B5%E8%BE%A3%E9%94%85%E9%A6%99%E9%BA%BB" rel="stylesheet"></noscript>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -139,7 +143,7 @@
           <fieldset>
             <legend><span class="step">03</span> Set your heat</legend>
             <div class="heat">
-              <input type="range" id="heat" name="heat" min="0" max="4" step="1" value="2" aria-describedby="heat-value">
+              <input type="range" id="heat" name="heat" min="0" max="4" step="1" value="2" aria-label="Heat level" aria-describedby="heat-value">
               <div class="heat__scale" aria-hidden="true"><span>Gentle</span><span>Sichuan fire</span></div>
               <p id="heat-value" class="heat__value">Medium</p>
             </div>
